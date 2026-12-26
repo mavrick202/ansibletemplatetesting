@@ -3,8 +3,8 @@
     hosts: localhost
     gather_facts: yes
     vars:
-      custom_heading: "Welcome To AWS Training B78 ASG LAB"
-      custom_heading2: "This Custom Image Was Been Created By Packer Along With Lambda & Eventbridge For Batch 77"
+      custom_heading: "Welcome To AWS Training B79 ASG LAB"
+      custom_heading2: "This Custom Image Was Been Created By Packer Along With Lambda & Eventbridge For Batch 79"
       todays_date: "{{ ansible_facts['date_time']['date'] }}"
       host_name: "{{ ansible_facts['hostname'] }}"
       fqdn_name: "{{ ansible_facts['fqdn'] }}"
